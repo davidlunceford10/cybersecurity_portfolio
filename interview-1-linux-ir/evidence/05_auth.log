@@ -1,0 +1,193 @@
+2026-11-25T14:16:52.762482-07:00 horse systemd-logind[182]: New seat seat0.
+2026-11-25T14:17:01.465202-07:00 horse CRON[455]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:17:01.469305-07:00 horse CRON[455]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:17:03.834410-07:00 horse groupadd[463]: group added to /etc/group: name=davidlunceford10, GID=1000
+2026-11-25T14:17:03.839573-07:00 horse groupadd[463]: group added to /etc/gshadow: name=davidlunceford10
+2026-11-25T14:17:03.840733-07:00 horse groupadd[463]: new group: name=davidlunceford10, GID=1000
+2026-11-25T14:17:03.863446-07:00 horse useradd[468]: new user: name=davidlunceford10, UID=1000, GID=1000, home=/home/davidlunceford10, shell=/bin/bash, from=/dev/pts/0
+2026-11-25T14:17:20.336299-07:00 horse passwd[479]: pam_unix(passwd:chauthtok): password changed for davidlunceford10
+2026-11-25T14:17:20.365781-07:00 horse gpasswd[489]: members of group users set by root to davidlunceford10
+2026-11-25T14:17:20.379691-07:00 horse usermod[493]: add 'davidlunceford10' to group 'adm'
+2026-11-25T14:17:20.379780-07:00 horse usermod[493]: add 'davidlunceford10' to group 'cdrom'
+2026-11-25T14:17:20.379811-07:00 horse usermod[493]: add 'davidlunceford10' to group 'sudo'
+2026-11-25T14:17:20.379837-07:00 horse usermod[493]: add 'davidlunceford10' to group 'dip'
+2026-11-25T14:17:20.379891-07:00 horse usermod[493]: add 'davidlunceford10' to group 'plugdev'
+2026-11-25T14:17:20.379913-07:00 horse usermod[493]: add 'davidlunceford10' to shadow group 'adm'
+2026-11-25T14:17:20.379934-07:00 horse usermod[493]: add 'davidlunceford10' to shadow group 'cdrom'
+2026-11-25T14:17:20.379959-07:00 horse usermod[493]: add 'davidlunceford10' to shadow group 'sudo'
+2026-11-25T14:17:20.380014-07:00 horse usermod[493]: add 'davidlunceford10' to shadow group 'dip'
+2026-11-25T14:17:20.380036-07:00 horse usermod[493]: add 'davidlunceford10' to shadow group 'plugdev'
+2026-11-25T14:17:20.414474-07:00 horse su[512]: (to davidlunceford10) root on pts/0
+2026-11-25T14:17:20.415211-07:00 horse su[512]: pam_unix(su:session): session opened for user davidlunceford10(uid=1000) by (uid=0)
+2026-11-25T14:17:20.426248-07:00 horse systemd-logind[182]: New session 'c1' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:20.476931-07:00 horse (systemd): pam_unix(systemd-user:session): session opened for user davidlunceford10(uid=1000) by davidlunceford10(uid=0)
+2026-11-25T14:17:20.478149-07:00 horse systemd-logind[182]: New session 'c2' of user 'davidlunceford10' with class 'manager' and type 'unspecified'.
+2026-11-25T14:17:20.649901-07:00 horse su[512]: pam_unix(su:session): session closed for user davidlunceford10
+2026-11-25T14:17:20.653484-07:00 horse systemd-logind[182]: Session c1 logged out. Waiting for processes to exit.
+2026-11-25T14:17:20.654681-07:00 horse systemd-logind[182]: Removed session c1.
+2026-11-25T14:17:30.766092-07:00 horse systemd-logind[182]: Removed session c2.
+2026-11-25T14:17:30.766372-07:00 horse (sd-pam): pam_unix(systemd-user:session): session closed for user davidlunceford10
+2026-11-25T14:17:31.202013-07:00 horse su[590]: (to davidlunceford10) root on pts/0
+2026-11-25T14:17:31.202985-07:00 horse su[590]: pam_unix(su:session): session opened for user davidlunceford10(uid=1000) by (uid=0)
+2026-11-25T14:17:31.211768-07:00 horse systemd-logind[182]: New session 'c3' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:31.283345-07:00 horse (systemd): pam_unix(systemd-user:session): session opened for user davidlunceford10(uid=1000) by davidlunceford10(uid=0)
+2026-11-25T14:17:31.284405-07:00 horse systemd-logind[182]: New session 'c4' of user 'davidlunceford10' with class 'manager' and type 'unspecified'.
+2026-11-25T14:17:31.461831-07:00 horse su[590]: pam_unix(su:session): session closed for user davidlunceford10
+2026-11-25T14:17:31.464708-07:00 horse systemd-logind[182]: Session c3 logged out. Waiting for processes to exit.
+2026-11-25T14:17:31.470779-07:00 horse su[634]: (to davidlunceford10) root on pts/0
+2026-11-25T14:17:31.471431-07:00 horse systemd-logind[182]: Removed session c3.
+2026-11-25T14:17:31.472106-07:00 horse su[634]: pam_unix(su:session): session opened for user davidlunceford10(uid=1000) by (uid=0)
+2026-11-25T14:17:31.475473-07:00 horse systemd-logind[182]: New session 'c5' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:31.487616-07:00 horse su[634]: pam_unix(su:session): session closed for user davidlunceford10
+2026-11-25T14:17:31.491617-07:00 horse systemd-logind[182]: Session c5 logged out. Waiting for processes to exit.
+2026-11-25T14:17:31.493213-07:00 horse systemd-logind[182]: Removed session c5.
+2026-11-25T14:17:31.497656-07:00 horse su[652]: (to davidlunceford10) root on pts/0
+2026-11-25T14:17:31.498615-07:00 horse su[652]: pam_unix(su:session): session opened for user davidlunceford10(uid=1000) by (uid=0)
+2026-11-25T14:17:31.502142-07:00 horse systemd-logind[182]: New session 'c6' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:31.512944-07:00 horse su[652]: pam_unix(su:session): session closed for user davidlunceford10
+2026-11-25T14:17:31.515496-07:00 horse systemd-logind[182]: Session c6 logged out. Waiting for processes to exit.
+2026-11-25T14:17:31.518137-07:00 horse systemd-logind[182]: Removed session c6.
+2026-11-25T14:17:31.930876-07:00 horse su[665]: (to davidlunceford10) root on pts/0
+2026-11-25T14:17:31.931842-07:00 horse su[665]: pam_unix(su:session): session opened for user davidlunceford10(uid=1000) by (uid=0)
+2026-11-25T14:17:31.935309-07:00 horse systemd-logind[182]: New session 'c7' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:32.453202-07:00 horse su[665]: pam_unix(su:session): session closed for user davidlunceford10
+2026-11-25T14:17:32.456067-07:00 horse systemd-logind[182]: Session c7 logged out. Waiting for processes to exit.
+2026-11-25T14:17:32.457114-07:00 horse systemd-logind[182]: Removed session c7.
+2026-11-25T14:17:32.459125-07:00 horse su[706]: (to davidlunceford10) root on pts/0
+2026-11-25T14:17:32.460295-07:00 horse su[706]: pam_unix(su:session): session opened for user davidlunceford10(uid=1000) by (uid=0)
+2026-11-25T14:17:32.463427-07:00 horse systemd-logind[182]: New session 'c8' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:32.500554-07:00 horse su[706]: pam_unix(su:session): session closed for user davidlunceford10
+2026-11-25T14:17:32.502686-07:00 horse systemd-logind[182]: Session c8 logged out. Waiting for processes to exit.
+2026-11-25T14:17:32.893146-07:00 horse login: pam_unix(login:session): session opened for user davidlunceford10(uid=1000) by davidlunceford10(uid=0)
+2026-11-25T14:17:32.896044-07:00 horse systemd-logind[182]: New session 'c9' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:17:33.051537-07:00 horse systemd-logind[182]: Removed session c8.
+2026-11-25T14:17:53.656832-07:00 horse systemd-logind[182]: The system will power off now!
+2026-11-25T14:17:53.705881-07:00 horse systemd-logind[182]: System is powering down.
+2026-11-25T14:17:53.718496-07:00 horse login: pam_unix(login:session): session closed for user davidlunceford10
+2026-11-25T14:30:30.741938-07:00 horse systemd-logind[168]: New seat seat0.
+2026-11-25T14:30:33.495379-07:00 horse login: pam_unix(login:session): session opened for user davidlunceford10(uid=1000) by davidlunceford10(uid=0)
+2026-11-25T14:30:33.569677-07:00 horse systemd-logind[168]: New session 'c1' of user 'davidlunceford10' with class 'user' and type 'tty'.
+2026-11-25T14:30:33.590815-07:00 horse (systemd): pam_unix(systemd-user:session): session opened for user davidlunceford10(uid=1000) by davidlunceford10(uid=0)
+2026-11-25T14:30:33.592029-07:00 horse systemd-logind[168]: New session 'c2' of user 'davidlunceford10' with class 'manager' and type 'unspecified'.
+2026-11-25T14:40:21.298028-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:40:21.298332-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/bin/apt update
+2026-11-25T14:40:31.876513-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:40:31.891277-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:40:31.891371-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/bin/apt install -y openssh-server rsyslog cron
+2026-11-25T14:40:36.835379-07:00 horse (systemd-stdio-bridge): pam_unix(login:session): session opened for user davidlunceford10(uid=1000) by davidlunceford10(uid=0)
+2026-11-25T14:40:37.000566-07:00 horse (sd-pam): pam_unix(login:session): session closed for user davidlunceford10
+2026-11-25T14:40:41.834920-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:41:53.708757-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:41:53.712266-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/service rsyslog start
+2026-11-25T14:41:54.433780-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:41:54.447839-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:41:54.447964-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/service cron start
+2026-11-25T14:41:54.982474-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:41:54.997905-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:41:54.997998-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/service ssh start
+2026-11-25T14:41:55.631650-07:00 horse sshd[1430]: Server listening on 0.0.0.0 port 22.
+2026-11-25T14:41:55.631779-07:00 horse sshd[1430]: Server listening on :: port 22.
+2026-11-25T14:41:55.633489-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:44:13.525437-07:00 horse davidlunceford10: IR lab logging test
+2026-11-25T14:44:13.542063-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:44:13.542188-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/bin/tail -n 3 /var/log/auth.log
+2026-11-25T14:44:13.548958-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:44:31.072683-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:44:31.072803-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/sshd -T
+2026-11-25T14:44:31.081572-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:44:46.651768-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:44:46.652083-07:00 horse sudo: davidlunceford10 :  PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/bin/tee /etc/ssh/sshd_config.d/00-lab.conf
+2026-11-25T14:44:46.657052-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:44:46.672607-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:44:46.672704-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/service ssh restart
+2026-11-25T14:44:46.691653-07:00 horse sshd[1430]: Received signal 15; terminating.
+2026-11-25T14:44:46.761095-07:00 horse sshd[1513]: Server listening on 0.0.0.0 port 22.
+2026-11-25T14:44:46.761248-07:00 horse sshd[1513]: Server listening on :: port 22.
+2026-11-25T14:44:46.763032-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:46:11.421221-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:46:11.424362-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash testuser
+2026-11-25T14:46:11.453438-07:00 horse useradd[1533]: new group: name=testuser, GID=1001
+2026-11-25T14:46:11.453694-07:00 horse useradd[1533]: new user: name=testuser, UID=1001, GID=1001, home=/home/testuser, shell=/bin/bash, from=/dev/pts/3
+2026-11-25T14:46:11.493247-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:46:11.508255-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:46:11.508408-07:00 horse sudo: davidlunceford10 :  PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/chpasswd 
+2026-11-25T14:46:11.550007-07:00 horse chpasswd[1547]: pam_unix(chpasswd:chauthtok): password changed for testuser
+2026-11-25T14:46:11.551347-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:46:11.565713-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:46:11.565805-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo testuser
+2026-11-25T14:46:11.581728-07:00 horse usermod[1560]: add 'testuser' to group 'sudo'
+2026-11-25T14:46:11.581834-07:00 horse usermod[1560]: add 'testuser' to shadow group 'sudo'
+2026-11-25T14:46:11.593770-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:48:48.083761-07:00 horse unix_chkpwd[1583]: password check failed for user (testuser)
+2026-11-25T14:48:48.084089-07:00 horse sshd-session[1581]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+2026-11-25T14:48:50.179507-07:00 horse sshd-session[1581]: Failed password for testuser from 127.0.0.1 port 44700 ssh2
+2026-11-25T14:48:53.157313-07:00 horse unix_chkpwd[1584]: password check failed for user (testuser)
+2026-11-25T14:48:55.356737-07:00 horse sshd-session[1581]: Failed password for testuser from 127.0.0.1 port 44700 ssh2
+2026-11-25T14:48:57.718507-07:00 horse unix_chkpwd[1585]: password check failed for user (testuser)
+2026-11-25T14:48:59.285486-07:00 horse sshd-session[1581]: Failed password for testuser from 127.0.0.1 port 44700 ssh2
+2026-11-25T14:49:00.669811-07:00 horse sshd-session[1581]: Connection closed by authenticating user testuser 127.0.0.1 port 44700 [preauth]
+2026-11-25T14:49:00.670031-07:00 horse sshd-session[1581]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+2026-11-25T14:49:18.756923-07:00 horse unix_chkpwd[1599]: password check failed for user (testuser)
+2026-11-25T14:49:18.757315-07:00 horse sshd-session[1597]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+2026-11-25T14:49:20.823428-07:00 horse sshd-session[1597]: Failed password for testuser from 127.0.0.1 port 42488 ssh2
+2026-11-25T14:49:34.912433-07:00 horse unix_chkpwd[1600]: password check failed for user (testuser)
+2026-11-25T14:49:36.935083-07:00 horse sshd-session[1597]: Failed password for testuser from 127.0.0.1 port 42488 ssh2
+2026-11-25T14:49:39.913310-07:00 horse unix_chkpwd[1601]: password check failed for user (testuser)
+2026-11-25T14:49:42.081863-07:00 horse sshd-session[1597]: Failed password for testuser from 127.0.0.1 port 42488 ssh2
+2026-11-25T14:49:42.862979-07:00 horse sshd-session[1597]: Connection closed by authenticating user testuser 127.0.0.1 port 42488 [preauth]
+2026-11-25T14:49:42.863913-07:00 horse sshd-session[1597]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=testuser
+2026-11-25T14:49:53.912877-07:00 horse sshd-session[1613]: Accepted password for testuser from 127.0.0.1 port 48834 ssh2
+2026-11-25T14:49:53.914576-07:00 horse sshd-session[1613]: pam_unix(sshd:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-11-25T14:49:53.925746-07:00 horse systemd-logind[168]: New session 'c4' of user 'testuser' with class 'user' and type 'tty'.
+2026-11-25T14:49:53.964679-07:00 horse (systemd): pam_unix(systemd-user:session): session opened for user testuser(uid=1001) by testuser(uid=0)
+2026-11-25T14:49:53.965901-07:00 horse systemd-logind[168]: New session 'c5' of user 'testuser' with class 'manager' and type 'unspecified'.
+2026-11-25T14:51:48.864391-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by testuser(uid=1001)
+2026-11-25T14:51:48.867999-07:00 horse sudo: testuser : TTY=/dev/pts/3 ; PWD=/home/testuser ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash sysbackup
+2026-11-25T14:51:48.887861-07:00 horse useradd[1759]: new group: name=sysbackup, GID=1002
+2026-11-25T14:51:48.890353-07:00 horse useradd[1759]: new user: name=sysbackup, UID=1002, GID=1002, home=/home/sysbackup, shell=/bin/bash, from=/dev/pts/4
+2026-11-25T14:51:48.924295-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:51:48.939952-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by testuser(uid=1001)
+2026-11-25T14:51:48.940117-07:00 horse sudo: testuser :  PWD=/home/testuser ; USER=root ; COMMAND=/usr/sbin/chpasswd 
+2026-11-25T14:51:48.971665-07:00 horse chpasswd[1773]: pam_unix(chpasswd:chauthtok): password changed for sysbackup
+2026-11-25T14:51:48.972801-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:51:48.987240-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by testuser(uid=1001)
+2026-11-25T14:51:48.987335-07:00 horse sudo: testuser : TTY=/dev/pts/3 ; PWD=/home/testuser ; USER=root ; COMMAND=/usr/sbin/usermod -aG sudo sysbackup
+2026-11-25T14:51:49.002266-07:00 horse usermod[1786]: add 'sysbackup' to group 'sudo'
+2026-11-25T14:51:49.002410-07:00 horse usermod[1786]: add 'sysbackup' to shadow group 'sudo'
+2026-11-25T14:51:49.015243-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:51:49.030365-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by testuser(uid=1001)
+2026-11-25T14:51:49.030519-07:00 horse sudo: testuser :  PWD=/home/testuser ; USER=root ; COMMAND=/usr/bin/tee /etc/cron.d/sysupdate
+2026-11-25T14:51:49.035413-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:52:01.009617-07:00 horse CRON[1805]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:52:01.015983-07:00 horse CRON[1805]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:53:01.022307-07:00 horse CRON[1809]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:53:01.030286-07:00 horse CRON[1809]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:54:01.036790-07:00 horse CRON[1823]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:54:01.043218-07:00 horse CRON[1823]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:55:01.049370-07:00 horse CRON[1827]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:55:01.056123-07:00 horse CRON[1827]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:56:01.064040-07:00 horse CRON[1856]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:56:01.074081-07:00 horse CRON[1856]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:57:01.080437-07:00 horse CRON[1862]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:57:01.087133-07:00 horse CRON[1862]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:57:25.589971-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:57:25.593257-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/bin/mkdir -p /evidence/IR-001
+2026-11-25T14:57:25.596756-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:57:25.610536-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T14:57:25.610724-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/2 ; PWD=/home/davidlunceford10 ; USER=root ; COMMAND=/usr/bin/chown -R davidlunceford10 /evidence
+2026-11-25T14:57:25.616066-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T14:58:01.094179-07:00 horse CRON[1898]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:58:01.100538-07:00 horse CRON[1898]: pam_unix(cron:session): session closed for user root
+2026-11-25T14:59:01.106724-07:00 horse CRON[1907]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T14:59:01.113969-07:00 horse CRON[1907]: pam_unix(cron:session): session closed for user root
+2026-11-25T15:00:01.120415-07:00 horse CRON[1914]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T15:00:01.127487-07:00 horse CRON[1914]: pam_unix(cron:session): session closed for user root
+2026-11-25T15:00:26.278189-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T15:00:26.278490-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/4 ; PWD=/evidence/IR-001 ; USER=root ; COMMAND=/usr/bin/ss -tanp
+2026-11-25T15:00:26.298021-07:00 horse sudo: pam_unix(sudo:session): session closed for user root
+2026-11-25T15:01:01.136965-07:00 horse CRON[1928]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T15:01:01.144615-07:00 horse CRON[1928]: pam_unix(cron:session): session closed for user root
+2026-11-25T15:02:01.151984-07:00 horse CRON[1960]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-11-25T15:02:01.159118-07:00 horse CRON[1960]: pam_unix(cron:session): session closed for user root
+2026-11-25T15:02:28.437185-07:00 horse sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-11-25T15:02:28.440809-07:00 horse sudo: davidlunceford10 : TTY=/dev/pts/4 ; PWD=/evidence/IR-001 ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log 05_auth.log

@@ -1,0 +1,7 @@
+CASE: IR-001   SYSTEM: WSL2 Ubuntu lab (owned by David Lunceford)
+Collected by: David Lunceford    Method: live response, commands recorded with script
+Evidence: files 01-08 in /evidence/IR-001 ; SHA-256 values in hashes.sha256
+Storage: /evidence/IR-001 (lab - would be external media in production)
+TRANSFERS:
+Date/Time (UTC) | Released by | Received by | Purpose
+Wed Nov 25 22:16:00 UTC 2026

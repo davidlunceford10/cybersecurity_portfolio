@@ -1,0 +1,4 @@
+ 15:00:26 up 30 min,  2 users,  load average: 0.00, 0.00, 0.00
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+testuser pts/3    127.0.0.1        14:49    4:56   0.05s  0.05s -bash
+davidlun pts/1    -                14:30   29:54   0.04s  0.04s -bash

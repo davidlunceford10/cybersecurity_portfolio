@@ -1,0 +1,39 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24660 15900 ?        Ss   14:30   0:04 /sbin/init
+root           2  0.0  0.0   3180  2204 hvc0     Sl+  14:30   0:00 /init
+root           6  0.0  0.0   3180  2040 hvc0     Sl+  14:30   0:00  \_ plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root         329  0.0  0.0   3184  1108 ?        Ss   14:30   0:00  \_ /init
+root         330  0.0  0.0   3200  1248 ?        S    14:30   0:00  |   \_ /init
+davidlu+     334  0.0  0.0   6268  5536 pts/0    Ss   14:30   0:00  |       \_ -bash
+davidlu+    1612  0.0  0.1  14432 10116 pts/0    S+   14:49   0:00  |           \_ ssh testuser@127.0.0.1
+root         337  0.0  0.0   8648  5508 ?        Ss   14:30   0:00  \_ login -- davidlunceford10
+davidlu+     412  0.0  0.0   6136  5404 pts/1    Ss+  14:30   0:00  |   \_ -bash
+root         463  0.0  0.0   3184  1116 ?        Ss   14:30   0:00  \_ /init
+root         465  0.0  0.0   3200  1256 ?        S    14:30   0:00      \_ /init
+davidlu+     469  0.0  0.0   6268  5540 pts/2    Ss   14:30   0:00          \_ -bash
+davidlu+    1889  0.0  0.0   3240  2160 pts/2    S+   14:57   0:00              \_ script -a /evidence/IR-001_session.log
+davidlu+    1890  0.0  0.0   6216  5556 pts/4    Ss   14:57   0:00                  \_ bash -i
+davidlu+    1918  0.0  0.0   7160  4416 pts/4    R+   15:00   0:00                      \_ ps auxf
+root          49  0.0  0.2  66792 20560 ?        S<s  14:30   0:00 /usr/lib/systemd/systemd-journald
+systemd+      66  0.0  0.1  22416 14484 ?        Ss   14:30   0:00 /usr/lib/systemd/systemd-resolved
+root          90  0.0  0.1  35252 12296 ?        Ss   14:30   0:00 /usr/lib/systemd/systemd-udevd
+root         156  0.0  0.0   2888  1948 ?        Ss   14:30   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+_chrony      236  0.0  0.0  20424  6468 ?        S    14:30   0:00  \_ /usr/sbin/chronyd -n -F 1 -x
+_chrony      246  0.0  0.0  12096  2404 ?        S    14:30   0:00      \_ /usr/sbin/chronyd -n -F 1 -x
+root         158  0.0  0.0   4472  3152 ?        Ss   14:30   0:00 /usr/sbin/cron -f -P
+message+     159  0.0  0.0   8816  5624 ?        Ss   14:30   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         164  0.0  0.3  44096 29780 ?        Ss   14:30   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         168  0.0  0.1  18516  9492 ?        Ss   14:30   0:00 /usr/lib/systemd/systemd-logind
+root         261  0.0  0.4 123460 32828 ?        Ssl  14:30   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         277  0.0  0.0   5492  2748 tty1     Ss+  14:30   0:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+davidlu+     384  0.0  0.1  22752 13480 ?        Ss   14:30   0:00 /usr/lib/systemd/systemd --user
+davidlu+     386  0.0  0.0  22924  4108 ?        S    14:30   0:00  \_ (sd-pam)
+davidlu+     852  0.0  0.0   8548  5136 ?        Ss   14:40   0:00  \_ /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+polkitd      623  0.0  0.1 306444  8324 ?        Ssl  14:40   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+syslog      1065  0.0  0.0 220548  5340 ?        Ssl  14:40   0:00 /usr/sbin/rsyslogd -n -iNONE
+root        1513  0.0  0.0  10744  7756 ?        Ss   14:44   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root        1613  0.0  0.1  18524 12684 ?        Ss   14:49   0:00  \_ sshd-session: testuser [priv]
+testuser    1689  0.0  0.0  18684  7756 ?        S    14:49   0:00      \_ sshd-session: testuser@pts/3
+testuser    1690  0.0  0.0   6268  5532 pts/3    Ss+  14:49   0:00          \_ -bash
+testuser    1619  0.0  0.1  22520 13444 ?        Ss   14:49   0:00 /usr/lib/systemd/systemd --user
+testuser    1621  0.0  0.0  22916  4104 ?        S    14:49   0:00  \_ (sd-pam)

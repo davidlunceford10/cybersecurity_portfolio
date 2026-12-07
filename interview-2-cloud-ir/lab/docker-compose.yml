@@ -1,0 +1,98 @@
+# IR demo: "cloud in a box". Each service stands in for one AWS/GCP piece.
+name: ir-demo
+
+x-build: &build
+  context: .
+  args:
+    BASE_IMAGE: ${BASE_IMAGE:-python:3.12-alpine}
+    INSTALL_PKGS: ${INSTALL_PKGS:-1}
+
+services:
+  # The "cloud control plane": IAM keys + API + audit trail (CloudTrail) + web console
+  cloudapi:
+    build: *build
+    image: ir-demo-base:latest
+    container_name: ir-demo-cloudapi
+    command: ["python3", "/app/cloudapi.py"]
+    volumes: ["./data:/data"]
+    ports: ["8081:8081"]
+    networks: [prod]
+    labels: {ir-demo.project: ir-demo, ir-demo.role: platform}
+    restart: unless-stopped
+
+  # The victim web server (EC2 instance / Compute Engine VM)
+  victim:
+    image: ir-demo-base:latest
+    container_name: ir-demo-victim
+    hostname: web-01
+    command: ["python3", "/app/victim.py"]
+    volumes: ["./data/keys/ir-demo-key.pub:/keys/authorized_keys:ro"]
+    networks: [prod]
+    labels: {ir-demo.project: ir-demo, ir-demo.role: workload}
+    depends_on: [cloudapi]
+
+  # Front door for the website (load balancer). Port 8080 = the public website.
+  edge:
+    image: ir-demo-base:latest
+    container_name: ir-demo-edge
+    command: ["python3", "/app/edge.py"]
+    ports: ["8080:8080"]
+    networks: [prod]
+    labels: {ir-demo.project: ir-demo, ir-demo.role: platform}
+    depends_on: [cloudapi]
+    restart: unless-stopped
+
+  # "The internet", including a malicious command-and-control (C2) domain.
+  # Its log plays the role of DNS / VPC flow logs.
+  internet:
+    image: ir-demo-base:latest
+    container_name: ir-demo-internet
+    command: ["python3", "/app/internet.py"]
+    volumes: ["./data:/data"]
+    networks: [prod]
+    labels: {ir-demo.project: ir-demo, ir-demo.role: platform}
+    depends_on: [cloudapi]
+    restart: unless-stopped
+
+  # Threat detection (GuardDuty / Security Command Center)
+  detector:
+    image: ir-demo-base:latest
+    container_name: ir-demo-detector
+    command: ["python3", "/app/detector.py"]
+    volumes: ["./data:/data"]
+    networks: [prod]
+    labels: {ir-demo.project: ir-demo, ir-demo.role: platform}
+    depends_on: [cloudapi]
+    restart: unless-stopped
+
+  # Event bus + automated responder (EventBridge + Lambda)
+  responder:
+    image: ir-demo-base:latest
+    container_name: ir-demo-responder
+    command: ["python3", "/app/eventbus.py"]
+    volumes:
+      - ./data:/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      RESPONDER_KEY_ID: LABKIRRESPONDER00001
+      RESPONDER_SECRET: responder-secret-demo
+      EXPORT_FS: ${EXPORT_FS:-1}
+    networks: [prod]
+    labels: {ir-demo.project: ir-demo, ir-demo.role: platform}
+    depends_on: [cloudapi]
+    restart: unless-stopped
+
+  # The simulated attacker's machine
+  attacker:
+    image: ir-demo-base:latest
+    container_name: ir-demo-attacker
+    command: ["python3", "-c", "import time\nwhile True: time.sleep(3600)"]
+    networks: [prod]
+    labels: {ir-demo.role: attacker-simulation}
+    depends_on: [cloudapi]
+
+networks:
+  prod:            # the normal network (VPC + normal security group)
+    name: ir-demo-net
+# The quarantine network (ir-quarantine-net, "internal" = no internet) is created by
+# setup.sh with: docker network create --internal ir-quarantine-net

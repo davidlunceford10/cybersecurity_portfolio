@@ -1,0 +1,8 @@
+# Keep Linux scripts with LF line endings even when cloned on Windows
+# (CRLF breaks bash with errors like "$'\r': command not found").
+*.sh   text eol=lf
+*.py   text eol=lf
+*.yml  text eol=lf
+Dockerfile text eol=lf
+*.ps1  text eol=crlf
+*.vhdx binary

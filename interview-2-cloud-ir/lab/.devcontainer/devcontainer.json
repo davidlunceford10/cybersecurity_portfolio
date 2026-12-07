@@ -1,0 +1,10 @@
+{
+  "name": "CYBER 201 IR lab",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": { "ghcr.io/devcontainers/features/docker-in-docker:2": {} },
+  "forwardPorts": [8080, 8081],
+  "portsAttributes": {
+    "8080": { "label": "Website (victim)" },
+    "8081": { "label": "Security console" }
+  }
+}
